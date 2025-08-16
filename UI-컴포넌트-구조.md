@@ -72,8 +72,8 @@ mode | utilities/mode/ | 🆕 추가
 label | base/label/ | ✅ 존재
 button | base/button/ | ✅ 존재
 checkbox | forms/checkbox/ | ✅ 존재
-radiobutton | forms/radiobutton/ | 🆕 추가
-switch | forms/switch/ | 🆕 추가
+radiobutton | forms/radiobutton/ | ✅ 추가
+switch | forms/switch/ | ✅ 추가
 textfield | forms/textfield/ | 🆕 추가
 textarea | forms/textarea/ | 🆕 추가
 select | forms/select/ | 🆕 추가
